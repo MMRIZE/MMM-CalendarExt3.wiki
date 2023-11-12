@@ -1,4 +1,4 @@
-- `skip` of event Object property
+- `skip` of event Object property ([Example](https://github.com/MMRIZE/MMM-CalendarExt3/wiki/Set-cell-background-instead-of-holiday-event))
 - `skipPassedEventToday` of config
 - eventTime color in multiday event
 - `more`, `morePopover` feature.
