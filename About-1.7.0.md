@@ -1,0 +1,7 @@
+- `skip` of event Object property
+- `skipPassedEventToday` of config
+- eventTime color in multiday event
+- `more`, `morePopover` feature.
+- Global object check. (For compatible with not browser environment)
+- Support `iconify`
+- auto-detect `firstDayOfWeek` and `minimalDaysOfNewYear`
