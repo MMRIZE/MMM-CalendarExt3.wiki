@@ -17,3 +17,4 @@
 - [[Set cell background instead of holiday event]]
 - [[Compatible with randomBrainstormer/MMM-GoogleCalendar]]
 - [[MMM-TelegramBot implementation]]
+- [[MMM-GoogleTask implementation]]
