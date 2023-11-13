@@ -1,4 +1,5 @@
 <img width="532" alt="image" src="https://github.com/MMRIZE/MMM-CalendarExt3/assets/1720610/6e130aa8-f90c-4498-b272-c03f9d6ce4a4">
+
 ```js
 {
 	module: "MMM-ModuleMonkeyPatch",
