@@ -1,5 +1,8 @@
 <img width="532" alt="image" src="https://github.com/MMRIZE/MMM-CalendarExt3/assets/1720610/6e130aa8-f90c-4498-b272-c03f9d6ce4a4">
 
+This cannot be done by the CX3 module itself; you need [`MMM-ModuleMonkeyPatch`](https://github.com/MMRIZE/MMM-ModuleMonkeyPatch).
+
+
 ```js
 {
 	module: "MMM-ModuleMonkeyPatch",
