@@ -67,3 +67,13 @@ Even though it would be helpful to use the new `more` feature, Still overflowed 
 <img width="211" alt="image" src="https://github.com/MMRIZE/MMM-CalendarExt3/assets/1720610/5523771f-1100-4cc2-bd85-003c1274a718">
 
 > `skipPassedEventToday: true`
+
+## Auto-detect calendar info by locale 
+Before 1.7.0, the user must manually set `firstDayOfWeek` and `minimalDaysOfNewYear` in the config to calculate the start day of the week, week number, weekend info, etc.
+
+Now, this module will calculate that info automatically with `locale`.
+
+For example;
+- When you set the locale as `en-US` (in the module config or global config), the week starts from Sunday.
+- When you set the locale as `en-GB`, the week starts from Monday.
+- When you set the locale as `ms-BN`,  
