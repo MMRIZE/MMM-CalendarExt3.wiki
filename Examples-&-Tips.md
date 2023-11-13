@@ -7,6 +7,13 @@
 	config: {
 ...
 ```
+- Remove week number: 
+```css
+/* css/custom.css
+.CX3 .cw {
+  display: none;
+}
+```
 - [[Set cell background instead of holiday event]]
 - [[Compatible with randomBrainstormer/MMM-GoogleCalendar]]
 - [[MMM-TelegramBot implementation]]
