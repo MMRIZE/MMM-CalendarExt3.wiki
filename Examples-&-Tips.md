@@ -9,7 +9,7 @@
 ```
 - Remove week number: 
 ```css
-/* css/custom.css
+/* css/custom.css */
 .CX3 .cw {
   display: none;
 }
