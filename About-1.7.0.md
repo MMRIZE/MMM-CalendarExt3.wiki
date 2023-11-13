@@ -42,3 +42,24 @@ If you don't want to show it, add this to your `css/custom.css`
   display: none;
 }
 ```
+
+## `more` for overflowed events.
+By the limitation of `maxEventLines` (and due to the resolution of the MM screen), overflowed events on the day had to be ignored. It was inconvenient.
+
+Now, CX3 can show how many events are ignored in the day. You can pop over the whole events list of that day by clicking/touching the header of the cell or more marks(White rounded number). The popover contents could be scrollable by touch/drag (if possible)
+
+<img width="561" alt="image" src="https://github.com/MMRIZE/MMM-CalendarExt3/assets/1720610/5a5a1573-a4c4-49e4-9e56-c2ff39ad98ea">
+
+<img width="709" alt="image" src="https://github.com/MMRIZE/MMM-CalendarExt3/assets/1720610/3dc44677-720d-445b-814f-cd470a68993a">
+
+
+
+## skipPassedEventToday
+Even though it would be helpful to use the new `more` feature, Still overflowed events would be inconvenient. Generally, upcoming events would be more important than past events especially for `today`. So you can skip the past events of today by this option. The skipped events will be shown again when today passes.
+
+- `skipPassedEventToday: false` (default)
+<img width="211" alt="image" src="https://github.com/MMRIZE/MMM-CalendarExt3/assets/1720610/cfe482b4-e8be-468e-b1dd-fcd70be360a0">
+
+
+- `skipPassedEventToday: true`
+<img width="211" alt="image" src="https://github.com/MMRIZE/MMM-CalendarExt3/assets/1720610/5523771f-1100-4cc2-bd85-003c1274a718">
