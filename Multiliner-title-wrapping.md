@@ -29,5 +29,8 @@ preProcessor: (ev) => {
 ```
 
 - Shorten time format. (22 is better than 10:00 PM)
+```js
+eventTimeOptions: { hour12:false, hourCycle: "h23", hour: "2-digit" },
+```
 - Use popover feature to see details of the event. (When your MM device supports touch/click)
 - Use other sidekick modules to look for details, like MMM-CalendarExt3Agenda, Or the default calendar module.
