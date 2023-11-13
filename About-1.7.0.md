@@ -52,6 +52,8 @@ Now, CX3 can show how many events are ignored in the day. You can pop over the w
 
 <img width="709" alt="image" src="https://github.com/MMRIZE/MMM-CalendarExt3/assets/1720610/3dc44677-720d-445b-814f-cd470a68993a">
 
+> **NOTICE** Firefox, Opera Mobile, Samsung Browser cannot handle a new de facto starndard `popover` feature yet.
+
 
 
 ## skipPassedEventToday
