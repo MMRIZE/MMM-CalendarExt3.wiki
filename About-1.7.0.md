@@ -35,3 +35,10 @@ To use `iconify`, you should set `defaultSymbolClassName: '',` in your default c
 a Fullday event doesn't need startTime and endTime. And for a single-day event, there is not enough place to show endTime. But for multi-day event, There would be enough space to display endTime of the last day of period. And it would be convenient.
 
 <img width="713" alt="image" src="https://github.com/MMRIZE/MMM-CalendarExt3/assets/1720610/8bbb76df-dc17-463a-b4f2-08ab5a4e986e">
+
+If you don't want to show it, Just add this into your `css/custom.css`
+```css
+.CX3 .event.multiday:not(.continueToNextWeek) .headline .endTime {
+  display: none;
+}
+```
