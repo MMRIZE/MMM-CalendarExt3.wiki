@@ -84,7 +84,7 @@ Of course, you can set them up manually by force for the exceptions.
 - To show custom weekend days for your job shift instead of public weekends. (e.g. `weekends: [1, 3, 5]` for Mon, Wed, Fri resting)
 - to adopt a locale but with a different language. (e.g. The Americans living in Germany, so the calendar system itself should be followed by German rule but displayed in English.)
 ```js
-locale: 'en-US', // Displayed things as US English, e.g. MM. DD. YYYY instead of European DD. MM. YYYY
+locale: 'en-US', // Displaying things as US English, e.g. MM. DD. YYYY instead of European DD. MM. YYYY
 firstDayOfWeek: 1, // German ISO rule. The week starts on Monday, not Sunday, as `en-US`
 minimalDaysOfNewYear: 4, 
 ```
