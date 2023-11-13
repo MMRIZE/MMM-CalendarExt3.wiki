@@ -5,6 +5,7 @@
 - Global object check. (For compatible with not browser environment)
 - Support `iconify`
 - auto-detect `firstDayOfWeek` and `minimalDaysOfNewYear`
+- `weekends' of config
 
 
 ## Using Iconify
@@ -71,9 +72,25 @@ Even though it would be helpful to use the new `more` feature, Still overflowed 
 ## Auto-detect calendar info by locale 
 Before 1.7.0, the user must manually set `firstDayOfWeek` and `minimalDaysOfNewYear` in the config to calculate the start day of the week, week number, weekend info, etc.
 
-Now, this module will calculate that info automatically with `locale`.
+Now, this module will calculate that info automatically with `locale` without your manual config for `firstDayOfWeek` and `minimalDaysOfNewYear` (Leave them as blank or `null`)
 
 For example;
 - When you set the locale as `en-US` (in the module config or global config), the week starts from Sunday.
 - When you set the locale as `en-GB`, the week starts from Monday.
-- When you set the locale as `ms-BN`,  
+- When you set the locale as `fa-IR`, the week starts from Saturday, and the weekend day will be only Friday.
+
+Of course, you can set them up manually by force for the exceptions.
+- Not supported natively in legacy browsers.
+- To show custom weekend days for your job shift instead of public weekends. (e.g. `weekends: [1, 3, 5]` for Mon, Wed, Fri resting)
+- to adopt a locale but with a different language. (e.g. The Americans living in Germany, so the calendar system itself should be followed by German rule but displayed in English.)
+```js
+locale: 'en-US', // Displayed things as US English, e.g. MM. DD. YYYY instead of European DD. MM. YYYY
+firstDayOfWeek: 1, // German ISO rule. The week starts on Monday, not Sunday, as `en-US`
+minimalDaysOfNewYear: 4, 
+```
+
+## `weekends` 
+A new config value, `weekends: []`, is introduced. By default, you don't have to set this by yourself because it is derived from the auto-detection of calendar info from the locale. This field will be fulfilled automatically unless you set it manually in config.
+Every day cell has `weekend` and `weekend_1` or `weekend_2` as its classname. 
+For example, `weekends: [6, 0]` means Saturday and Sunday will be considered weekends. Saturday will have `weekend weekend_1` and Sunday will have `weekend weekend_2`. Style them with this class name instead of the fixed `weekday_N`. You don't have to know which weekday is a weekend in a specific locale.
+
