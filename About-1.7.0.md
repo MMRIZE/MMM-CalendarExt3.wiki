@@ -5,7 +5,7 @@
 - Global object check. (For compatible with not browser environment)
 - Support `iconify`
 - auto-detect `firstDayOfWeek` and `minimalDaysOfNewYear`
-- `weekends' of config
+- `weekends` of config
 
 
 ## Using Iconify
