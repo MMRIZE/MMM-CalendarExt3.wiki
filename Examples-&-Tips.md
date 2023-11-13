@@ -2,9 +2,9 @@
 ```js
 // config/config.js 
 {
-	module: "calendar",
-	// position: "top_left",
-	config: {
+  module: "calendar",
+  // position: "top_left",
+  config: {
 ...
 ```
 - Remove week number: 
