@@ -58,8 +58,10 @@ Now, CX3 can show how many events are ignored in the day. You can pop over the w
 Even though it would be helpful to use the new `more` feature, Still overflowed events would be inconvenient. Generally, upcoming events would be more important than past events especially for `today`. So you can skip the past events of today by this option. The skipped events will be shown again when today passes.
 
 <img width="211" alt="image" src="https://github.com/MMRIZE/MMM-CalendarExt3/assets/1720610/cfe482b4-e8be-468e-b1dd-fcd70be360a0">
+
 > `skipPassedEventToday: false` (default)
 
 
 <img width="211" alt="image" src="https://github.com/MMRIZE/MMM-CalendarExt3/assets/1720610/5523771f-1100-4cc2-bd85-003c1274a718">
+
 > `skipPassedEventToday: true`
