@@ -1,10 +1,10 @@
 Welcome to the MMM-CalendarExt3 wiki!
 
 
-## Examples & Tips
+## [[Examples & Tips]]
 - [[Set cell background instead of holiday event]]
 
-## History
+## [[History]]
 ### 1.7.0 (2023-11-12)
 See the notes.([[About 1.7.0]])
 - **ADDED** `skip` of event Object property
