@@ -29,14 +29,14 @@ calendars: [
 
 
 **WARNING** 
-To use `iconify`, you should set `defaultSymbolClassName: '',` in your default calendar module. Ususally it is enough when you hide the original default calendar module to use with CX3. But if you want to use font-awesome icons together, you should add font-awesome classnames (e.g `fa`, `fas`, ...) by yourself.
+To use `iconify`, you should set `defaultSymbolClassName: '',` in your default calendar module. Usually, it is enough when you hide the original default calendar module to use with CX3. But if you want to use font-awesome icons together, you should add font-awesome classnames (e.g `fa`, `fas`, ...) by yourself.
 
 ### displaying startTime and endTime in multi-day event.
-a Fullday event doesn't need startTime and endTime. And for a single-day event, there is not enough place to show endTime. But for multi-day event, There would be enough space to display endTime of the last day of period. And it would be convenient.
+a Fullday event doesn't need startTime and endTime. And there is not enough place to show endTime for a single-day event. But for multi-day events, There would be enough space to display the endTime of the last day of the period. And it would be convenient. The position where the endTime would be displayed will be near the event's last day.
 
 <img width="713" alt="image" src="https://github.com/MMRIZE/MMM-CalendarExt3/assets/1720610/8bbb76df-dc17-463a-b4f2-08ab5a4e986e">
 
-If you don't want to show it, Just add this into your `css/custom.css`
+If you don't want to show it, add this to your `css/custom.css`
 ```css
 .CX3 .event.multiday:not(.continueToNextWeek) .headline .endTime {
   display: none;
