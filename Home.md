@@ -4,11 +4,9 @@ Welcome to the MMM-CalendarExt3 wiki!
 ## Examples & Tips
 - [[Set cell background instead of holiday event]]
 
-## Notes
-- [[About 1.7.0]]
-
 ## History
 ### 1.7.0 (2023-11-12)
+See the notes.([[About 1.7.0]])
 - **ADDED** `skip` of event Object property
 - **ADDED** `skipPassedEventToday` of config
 - **FIXED** eventTime color in multiday event
@@ -16,6 +14,7 @@ Welcome to the MMM-CalendarExt3 wiki!
 - **ADDED** `more`, `morePopover` feature.
 - **ADDED** Support `iconify`
 - **ADDED** auto-detect `firstDayOfWeek` and `minimalDaysOfNewYear`
+
 
 ### 1.6.1 (2023-10-19)
 - **FIXED** A bug of missing events of last day in `day` view.
