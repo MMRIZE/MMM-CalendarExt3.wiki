@@ -92,5 +92,8 @@ minimalDaysOfNewYear: 4,
 ## `weekends` 
 A new config value, `weekends: []`, is introduced. By default, you don't have to set this by yourself because it is derived from the auto-detection of calendar info from the locale. This field will be fulfilled automatically unless you set it manually in config.
 Every day cell has `weekend` and `weekend_1` or `weekend_2` as its classname. 
-For example, `weekends: [6, 0]` means Saturday and Sunday will be considered weekends. Saturday will have `weekend weekend_1` and Sunday will have `weekend weekend_2`. Style them with this class name instead of the fixed `weekday_N`. You don't have to know which weekday is a weekend in a specific locale.
+
+For example, `weekends: [6, 0]` means Saturday and Sunday will be considered weekends. Saturday will have `weekend weekend_1` and Sunday will have `weekend weekend_2`. 
+
+Style cells with these class names instead of the fixed `weekday_N`. You don't have to know which weekday is a weekend in a specific locale.
 
