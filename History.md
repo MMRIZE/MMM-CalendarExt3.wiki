@@ -1,3 +1,16 @@
+### 1.8.0 (2023-12-20)
+- **CHANGED** Some refactoring
+- **CHANGED** Some behaviour for the usage of notifications to control the module.
+- **REMOVED** `CX3_GLANCE_CALENDAR` notification was removed.
+- **REMOVED** `CX3_SET_DATE` notification also was removed.
+- **ADDED** `CX3_SET_CONFIG`, `CX3_GET_CONFIG`, `CX3_RESET` notifications are added, instead.
+- **ADDED** config property `skipDuplicated` is added.
+- **ADDED** config property `monthIndex` is added. Now you can assign relative month view from today or `referenceDate`
+- **ADDED** config property `referenceDate` is added.
+
+### 1.7.1 (2023-11-17)
+- **ADDED** `useMarquee` config filed and `noMarquee` event object property
+
 ### 1.7.0 (2023-11-12)
 See the notes.([[About 1.7.0]])
 - **ADDED** `skip` of event Object property
@@ -7,7 +20,6 @@ See the notes.([[About 1.7.0]])
 - **ADDED** `more`, `morePopover` feature.
 - **ADDED** Support `iconify`
 - **ADDED** auto-detect `firstDayOfWeek` and `minimalDaysOfNewYear`
-
 
 ### 1.6.1 (2023-10-19)
 - **FIXED** A bug of missing events of last day in `day` view.
