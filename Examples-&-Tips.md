@@ -9,8 +9,8 @@
 ```
 - Remove week number: 
 ```css
-/* css/custom.css */
-.CX3 .cw {
+/* custom.css */
+.CX3 .cellContainer .cell:nth-child(1) .cw {
   display: none;
 }
 ```
