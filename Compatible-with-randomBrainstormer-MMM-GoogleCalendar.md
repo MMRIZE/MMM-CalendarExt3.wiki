@@ -1,5 +1,6 @@
 ```js
 preProcessor: (e) => {
+  if (e.startDate) return e // when event coming from default module, skip conversion.
   if (e.start?.dateTime) {
           e.startDate = new Date(e.start.dateTime).valueOf()
   } else if (e.start?.date) {
