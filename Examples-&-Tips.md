@@ -20,3 +20,4 @@
 - [[Compatible with randomBrainstormer/MMM-GoogleCalendar]]
 - [[MMM-TelegramBot implementation]]
 - [[MMM-GoogleTask implementation]]
+- [[To fix wrong repeated fullday event displaying (MM 2.27)]]
