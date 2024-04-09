@@ -1,6 +1,7 @@
 > In some MM versions (2.27 or something), Repeated full day events with Timezone are not displayed as normal.
 
 **Example**
+
 <img width="483" alt="image" src="https://github.com/MMRIZE/MMM-CalendarExt3/assets/1720610/7ff89860-c282-4140-a1b3-630b990ae418">
 
 The `Single` event and `Repeated` event both start at 0:00, but the `Repeated` event is displayed as 2 hours delayed. The `2 hours` are derived from GMT+2 of the TimeZone of original event. 
@@ -26,4 +27,5 @@ eventPayload: (payload) => {
 ```
 
 **Fixed Result**
+
 <img width="483" alt="image" src="https://github.com/MMRIZE/MMM-CalendarExt3/assets/1720610/d2fc4b41-b4e9-43bc-9d8d-52501c69898e">
