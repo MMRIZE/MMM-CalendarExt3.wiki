@@ -1,5 +1,8 @@
 > In some MM versions (2.27 or something), Repeated full day events with Timezone are not displayed as normal.
 
+**IMPORTANT**
+> Since V1.8.3, This issue would be included in the module itself, so you may not need this solution.
+
 **Example**
 
 <img width="483" alt="image" src="https://github.com/MMRIZE/MMM-CalendarExt3/assets/1720610/7ff89860-c282-4140-a1b3-630b990ae418">
