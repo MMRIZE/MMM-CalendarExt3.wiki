@@ -1,3 +1,5 @@
+### 1.8.2 (TRUNCATED)
+
 ### 1.8.1 (2024-02-13)
 - **CHANGED** Customizable literal text on popover template (through CSS)
 
