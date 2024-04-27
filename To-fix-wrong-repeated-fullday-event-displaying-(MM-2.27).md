@@ -1,7 +1,7 @@
 In some MM versions (2.27 or something), Repeated full day events with Timezone are not displayed as normal.
 
 **IMPORTANT**
-> Since V1.8.3, This issue would be included in the module itself, so you may not need this solution.
+> Since V1.8.3, This fix has been included in the CX3* modules themselves, so you may not need this solution.
 
 **Example**
 
