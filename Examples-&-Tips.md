@@ -21,3 +21,4 @@
 - [[MMM-TelegramBot implementation]]
 - [[MMM-GoogleTask implementation]]
 - [[To fix wrong repeated fullday event displaying (MM 2.27)]]
+- [[MMM-GPIO-Notifications & MMM-NotificationTrigger collaboration]]
