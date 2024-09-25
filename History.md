@@ -1,3 +1,10 @@
+### 1.9.0 (2024-10-25)
+- **ADDED** : Multi `maxEventLines` by number of weeks in the month.
+- **ADDED** : CSS attribute for number of weeks
+- **FIXED** : `eoc` bug on `mode: "day"`
+- **ADDED** : `customHeader`
+- **CHANGED** : behaviour of displaying `header`
+
 ### 1.8.3 (2024-04-28)
 - **FIXED** : MM's repeated singleday timezone issue
 - **FIXED** : hide time on multiday-fullday event
