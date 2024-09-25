@@ -1,3 +1,8 @@
+### 1.8.3 (2024-04-28)
+- **FIXED** : MM's repeated singleday timezone issue
+- **FIXED** : hide time on multiday-fullday event
+- **UPDATED** : more stable CX3_Shared structure
+
 ### 1.8.2 (TRUNCATED)
 
 ### 1.8.1 (2024-02-13)
