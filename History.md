@@ -1,3 +1,7 @@
+### 1.9.1 (2024-11-29)
+- **FIXED**: Checking `popover` feature properly. (#173)
+- **FIXED**: Error on touch/click event on the wrong position.
+
 ### 1.9.0 (2024-10-25)
 - **ADDED** : Multi `maxEventLines` by number of weeks in the month.
 - **ADDED** : CSS attribute for number of weeks
