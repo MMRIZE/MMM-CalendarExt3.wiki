@@ -1,3 +1,7 @@
+### 1.9.3 (2024-12-10)
+- **FIXED**: Date/Time format of the `popover` will respect the module's locale
+- **CHANGED**: newer `CX3_Shared`
+
 ### 1.9.2 (2024-11-30)
 - **FIXED**: Urgent fix for popover of the event.
 
