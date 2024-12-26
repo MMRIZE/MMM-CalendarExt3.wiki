@@ -1,3 +1,7 @@
+### 1.9.4 (2024-12-26)
+- **ADDED** : outgoing notification `CX3_DOM_UPDATED` with payload `{ instanceId }`
+- **FIXED** : logical bug on counting weeks in the December 
+
 ### 1.9.3 (2024-12-10)
 - **FIXED**: Date/Time format of the `popover` will respect the module's locale
 - **CHANGED**: newer `CX3_Shared`
